@@ -1,0 +1,18 @@
+# Music Credits (BGM)
+All game BGM tracks are authentic human-composed royalty-free music by PeriTune (https://peritune.com/).
+Embedded in-game under PeriTune official free commercial game terms.
+
+- bgm_title_theme_1.ogg : "Memories6" by PeriTune (https://peritune.com/music/PerituneMaterial_Memories6.mp3)
+- bgm_title_theme_2.ogg : "Recollection" by PeriTune (https://peritune.com/music/PerituneMaterial_Recollection.mp3)
+- bgm_campus_daily_1.ogg : "Breeze4" by PeriTune (https://peritune.com/music/PerituneMaterial_Breeze4.mp3)
+- bgm_campus_daily_2.ogg : "Sunlit Cafe" by PeriTune (https://peritune.com/music/Peritune_Sunlit_Cafe.mp3)
+- bgm_dusk_warm_1.ogg : "Memories6 Piano" by PeriTune (https://peritune.com/music/PerituneMaterial_Memories6_Piano.mp3)
+- bgm_dusk_warm_2.ogg : "Poema2 Guitar" by PeriTune (https://peritune.com/music/PerituneMaterial_Poema2_Guitar.mp3)
+- bgm_night_lofi_1.ogg : "Nook Nights" by PeriTune (https://peritune.com/music/Peritune_Nook_Nights.mp3)
+- bgm_night_lofi_2.ogg : "Gentle Brew" by PeriTune (https://peritune.com/music/Peritune_Gentle_Brew.mp3)
+- bgm_tension_low_1.ogg : "Hesitation Piano" by PeriTune (https://peritune.com/music/PerituneMaterial_Hesitation_Piano.mp3)
+- bgm_tension_low_2.ogg : "Mystery Detective" by PeriTune (https://peritune.com/music/PerituneMaterial_Mystery_Detective.mp3)
+- bgm_tension_high_1.ogg : "Rising Tension" by PeriTune (https://peritune.com/music/PeriTune_Rising_Tension.mp3)
+- bgm_city_chill_1.ogg : "Rainwalk" by PeriTune (https://peritune.com/music/PeriTune_Rainwalk.mp3)
+- bgm_city_chill_2.ogg : "Portside Cafe" by PeriTune (https://peritune.com/music/Peritune_Portside_Cafe.mp3)
+- bgm_city_rock_1.ogg : "The City Breathes Your Name" by PeriTune (https://peritune.com/music/Peritune_The_City_Breathes_Your_Name.mp3)
